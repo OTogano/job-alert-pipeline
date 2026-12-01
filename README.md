@@ -84,3 +84,7 @@ The pipeline runs automatically via GitHub Actions (`.github/workflows/run.yml`)
 ## Tech stack
 
 `Python`, `requests`, `BeautifulSoup4`, `SQLite`, `PyYAML`, `python-dotenv`, `GitHub Actions`, `Telegram Bot API`
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
