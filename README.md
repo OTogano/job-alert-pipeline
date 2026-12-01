@@ -88,3 +88,5 @@ The pipeline runs automatically via GitHub Actions (`.github/workflows/run.yml`)
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+The job listings stored in `jobs.db` are collected from third-party sites and remain the property of their respective owners; this licence applies to the code only.
